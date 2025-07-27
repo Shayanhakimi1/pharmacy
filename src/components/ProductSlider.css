@@ -1,0 +1,213 @@
+/* Product Slider Styles */
+.product-slider {
+  padding: 0 20px;
+  overflow: hidden;
+  width: 100%;
+  position: relative;
+}
+
+/* Mobile optimizations */
+@media (max-width: 768px) {
+  .product-slider {
+    padding: 0 12px;
+  }
+}
+
+/* Slide styling */
+.product-slider .swiper-slide {
+  height: auto;
+  display: flex;
+  align-items: stretch;
+}
+
+/* Navigation button styling */
+.product-slider-prev,
+.product-slider-next {
+  transition: all 0.3s ease;
+  border: 1px solid #e5e7eb;
+}
+
+.product-slider-prev:hover,
+.product-slider-next:hover {
+  transform: scale(1.1);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.product-slider-prev:active,
+.product-slider-next:active {
+  transform: scale(0.95);
+}
+
+/* Hide navigation on mobile */
+@media (max-width: 768px) {
+  .product-slider-prev,
+  .product-slider-next {
+    display: none;
+  }
+}
+
+/* Product card animations */
+.product-slider .swiper-slide > div {
+  transition: all 0.3s ease;
+  height: 100%;
+}
+
+.product-slider .swiper-slide:hover > div {
+  transform: translateY(-2px);
+}
+
+/* Image hover effects */
+.product-slider img {
+  transition: transform 0.3s ease;
+}
+
+/* Line clamp utility for product names */
+.line-clamp-2 {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  line-height: 1.4;
+  max-height: 2.8em;
+}
+
+/* Smooth transitions for all interactive elements */
+.product-slider button,
+.product-slider .group {
+  transition: all 0.3s ease;
+}
+
+/* Ensure consistent card heights */
+.product-slider .swiper-slide > div {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.product-slider .swiper-slide > div > div:last-child {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* Custom scrollbar for mobile */
+@media (max-width: 768px) {
+  .product-slider {
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+
+  .product-slider::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+/* Responsive spacing adjustments */
+@media (max-width: 480px) {
+  .product-slider {
+    padding: 0 8px;
+  }
+}
+
+@media (min-width: 1280px) {
+  .product-slider {
+    padding: 0 24px;
+  }
+}
+
+/* Ensure smooth performance */
+.product-slider,
+.product-slider .swiper-wrapper,
+.product-slider .swiper-slide {
+  transform: translateZ(0);
+  backface-visibility: hidden;
+}
+
+/* Loading state for images */
+.product-slider img {
+  background-color: #f3f4f6;
+  background-image: linear-gradient(
+      45deg,
+      transparent 25%,
+      rgba(255, 255, 255, 0.5) 25%,
+      rgba(255, 255, 255, 0.5) 75%,
+      transparent 75%,
+      transparent
+    ),
+    linear-gradient(
+      45deg,
+      transparent 25%,
+      rgba(255, 255, 255, 0.5) 25%,
+      rgba(255, 255, 255, 0.5) 75%,
+      transparent 75%,
+      transparent
+    );
+  background-size: 20px 20px;
+  background-position: 0 0, 10px 10px;
+}
+
+/* Hover effects for better UX */
+.product-slider .group:hover .opacity-0 {
+  opacity: 1;
+}
+
+.product-slider .group:hover .translate-y-2 {
+  transform: translateY(0);
+}
+
+/* Price styling */
+.product-slider .text-lg {
+  font-family: "Vazir", sans-serif;
+}
+
+/* Category badge styling */
+.product-slider .bg-green-50 {
+  backdrop-filter: blur(10px);
+}
+
+/* Discount badge animation */
+.product-slider .bg-red-500 {
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.8;
+  }
+}
+
+/* RTL support - Navigation arrows positioned correctly for Persian layout */
+.product-slider-prev {
+  /* Previous button on the right side for RTL */
+  right: 0;
+  margin-right: -20px;
+}
+
+.product-slider-next {
+  /* Next button on the left side for RTL */
+  left: 0;
+  margin-left: -20px;
+}
+
+/* Ensure proper RTL behavior */
+[dir="rtl"] .product-slider-prev,
+.product-slider-prev {
+  right: 0;
+  left: auto;
+  margin-right: -20px;
+  margin-left: 0;
+}
+
+[dir="rtl"] .product-slider-next,
+.product-slider-next {
+  left: 0;
+  right: auto;
+  margin-left: -20px;
+  margin-right: 0;
+}

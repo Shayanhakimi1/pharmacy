@@ -1,0 +1,702 @@
+[
+  {
+    "name": "کرم ضدآفتاب سینره SPF50",
+    "category": "محصولات آرایشی/بهداشتی",
+    "price": 150000,
+    "description": "کرم ضدآفتاب با SPF50 برای محافظت از پوست در برابر اشعه UV، مناسب پوست‌های حساس، تولید ایران.",
+    "image_url": "https://darukade.com/media/products/sinere-spf50.jpg"
+  },
+  {
+    "name": "شامپو ضدریزش مو مای",
+    "category": "محصولات آرایشی/بهداشتی",
+    "price": 80000,
+    "description": "شامپو تقویت‌کننده مو با عصاره‌های گیاهی، جلوگیری از ریزش مو، برند ایرانی مای.",
+    "image_url": "https://mosbatesabz.com/images/may-shampoo.jpg"
+  },
+  {
+    "name": "لوسیون بدن هیدرودرم",
+    "category": "محصولات آرایشی/بهداشتی",
+    "price": 120000,
+    "description": "لوسیون مرطوب‌کننده بدن برای پوست خشک، حاوی ویتامین E، تولید هیدرودرم ایران.",
+    "image_url": "https://darookhaneonline.com/hydroderm-lotion.jpg"
+  },
+  {
+    "name": "کرم دور چشم سینره",
+    "category": "محصولات آرایشی/بهداشتی",
+    "price": 90000,
+    "description": "کرم ضدچروک دور چشم با مواد طبیعی، کاهش پف و تیرگی، برند سینره.",
+    "image_url": "https://darukade.com/sinere-eye-cream.jpg"
+  },
+  {
+    "name": "صابون گیاهی باریج اسانس",
+    "category": "محصولات آرایشی/بهداشتی",
+    "price": 50000,
+    "description": "صابون ضدجوش با عصاره‌های گیاهی، مناسب پوست چرب، تولید باریج اسانس ایران.",
+    "image_url": "https://mosbatesabz.com/barij-soap.jpg"
+  },
+  {
+    "name": "ژل شستشوی صورت مای",
+    "category": "محصولات آرایشی/بهداشتی",
+    "price": 70000,
+    "description": "ژل پاک‌کننده صورت برای پوست‌های مختلط، بدون الکل، برند مای.",
+    "image_url": "https://darukade.com/may-face-gel.jpg"
+  },
+  {
+    "name": "کرم مرطوب‌کننده هیدرودرم",
+    "category": "محصولات آرایشی/بهداشتی",
+    "price": 100000,
+    "description": "کرم آبرسان صورت برای پوست خشک، حاوی هیالورونیک اسید، تولید ایران.",
+    "image_url": "https://darookhaneonline.com/hydroderm-moisturizer.jpg"
+  },
+  {
+    "name": "ماسک مو سینره",
+    "category": "محصولات آرایشی/بهداشتی",
+    "price": 110000,
+    "description": "ماسک ترمیم‌کننده موهای آسیب‌دیده، با پروتئین، برند سینره.",
+    "image_url": "https://mosbatesabz.com/sinere-hair-mask.jpg"
+  },
+  {
+    "name": "دئودورانت مای",
+    "category": "محصولات آرایشی/بهداشتی",
+    "price": 60000,
+    "description": "دئودورانت ضدعرق با رایحه ملایم، مناسب آقایان و بانوان، تولید مای.",
+    "image_url": "https://darukade.com/may-deodorant.jpg"
+  },
+  {
+    "name": "کرم ضدلک هیدرودرم",
+    "category": "محصولات آرایشی/بهداشتی",
+    "price": 130000,
+    "description": "کرم روشن‌کننده پوست برای کاهش لک‌های تیره، حاوی ویتامین C، برند هیدرودرم.",
+    "image_url": "https://darookhaneonline.com/hydroderm-anti-spot.jpg"
+  },
+  {
+    "name": "شامپو بچه سینره",
+    "category": "محصولات آرایشی/بهداشتی",
+    "price": 70000,
+    "description": "شامپو ملایم برای کودکان، بدون سوزش چشم، تولید سینره ایران.",
+    "image_url": "https://mosbatesabz.com/sinere-baby-shampoo.jpg"
+  },
+  {
+    "name": "لوسیون ضدآفتاب مای",
+    "category": "محصولات آرایشی/بهداشتی",
+    "price": 140000,
+    "description": "لوسیون ضدآفتاب SPF30 برای بدن، مقاوم در برابر آب، برند مای.",
+    "image_url": "https://darukade.com/may-sunscreen-lotion.jpg"
+  },
+  {
+    "name": "کرم پودر سینره",
+    "category": "محصولات آرایشی/بهداشتی",
+    "price": 95000,
+    "description": "کرم پودر مات‌کننده برای آرایش روزانه، پوشش‌دهی بالا، تولید سینره.",
+    "image_url": "https://darookhaneonline.com/sinere-foundation.jpg"
+  },
+  {
+    "name": "ژل آلوئه‌ورا هیدرودرم",
+    "category": "محصولات آرایشی/بهداشتی",
+    "price": 80000,
+    "description": "ژل مرطوب‌کننده با عصاره آلوئه‌ورا برای پوست‌های حساس، برند هیدرودرم.",
+    "image_url": "https://mosbatesabz.com/hydroderm-aloe-gel.jpg"
+  },
+  {
+    "name": "صابون زیتون باریج اسانس",
+    "category": "محصولات آرایشی/بهداشتی",
+    "price": 45000,
+    "description": "صابون طبیعی زیتون برای پوست خشک، نرم‌کننده، تولید باریج اسانس.",
+    "image_url": "https://darukade.com/barij-olive-soap.jpg"
+  },
+  {
+    "name": "کرم دست مای",
+    "category": "محصولات آرایشی/بهداشتی",
+    "price": 60000,
+    "description": "کرم مرطوب‌کننده دست با ویتامین E، جلوگیری از خشکی، برند مای.",
+    "image_url": "https://darookhaneonline.com/may-hand-cream.jpg"
+  },
+  {
+    "name": "ماسک صورت سینره",
+    "category": "محصولات آرایشی/بهداشتی",
+    "price": 85000,
+    "description": "ماسک آبرسان صورت با مواد گیاهی، برای پوست‌های کدر، تولید سینره.",
+    "image_url": "https://mosbatesabz.com/sinere-face-mask.jpg"
+  },
+  {
+    "name": "شامپو ضدشوره هیدرودرم",
+    "category": "محصولات آرایشی/بهداشتی",
+    "price": 90000,
+    "description": "شامپو درمانی ضدشوره با زینک، مناسب موهای چرب، برند هیدرودرم.",
+    "image_url": "https://darukade.com/hydroderm-anti-dandruff.jpg"
+  },
+  {
+    "name": "دستمال مرطوب مای",
+    "category": "محصولات آرایشی/بهداشتی",
+    "price": 30000,
+    "description": "دستمال مرطوب پاک‌کننده آرایش، بدون الکل، بسته ۲۰ عددی، تولید مای.",
+    "image_url": "https://darookhaneonline.com/may-wipes.jpg"
+  },
+  {
+    "name": "کرم ضدترک سینره",
+    "category": "محصولات آرایشی/بهداشتی",
+    "price": 110000,
+    "description": "کرم جلوگیری از ترک پوست بدن، مناسب بارداری، برند سینره.",
+    "image_url": "https://mosbatesabz.com/sinere-stretch-mark.jpg"
+  },
+  {
+    "name": "لوسیون پس از اصلاح مای",
+    "category": "محصولات آرایشی/بهداشتی",
+    "price": 70000,
+    "description": "لوسیون آرام‌بخش پوست پس از اصلاح، ضدالتهاب، تولید مای.",
+    "image_url": "https://darukade.com/may-aftershave.jpg"
+  },
+  {
+    "name": "کرم شب هیدرودرم",
+    "category": "محصولات آرایشی/بهداشتی",
+    "price": 120000,
+    "description": "کرم شب ترمیم‌کننده پوست، با رتینول، برند هیدرودرم.",
+    "image_url": "https://darookhaneonline.com/hydroderm-night-cream.jpg"
+  },
+  {
+    "name": "شامپو رنگ مو سینره",
+    "category": "محصولات آرایشی/بهداشتی",
+    "price": 95000,
+    "description": "شامپو محافظ رنگ مو، جلوگیری از محو شدن رنگ، تولید سینره.",
+    "image_url": "https://mosbatesabz.com/sinere-color-shampoo.jpg"
+  },
+  {
+    "name": "ژل بهداشتی بانوان مای",
+    "category": "محصولات آرایشی/بهداشتی",
+    "price": 80000,
+    "description": "ژل شستشوی بهداشتی با pH متعادل، ضدباکتری، برند مای.",
+    "image_url": "https://darukade.com/may-feminine-gel.jpg"
+  },
+  {
+    "name": "کرم پا هیدرودرم",
+    "category": "محصولات آرایشی/بهداشتی",
+    "price": 90000,
+    "description": "کرم نرم‌کننده پا برای ترک‌های پاشنه، حاوی اوره، تولید هیدرودرم.",
+    "image_url": "https://darookhaneonline.com/hydroderm-foot-cream.jpg"
+  },
+  {
+    "name": "ویتامین C ابیان دارو",
+    "category": "ویتامین ها",
+    "price": 50000,
+    "description": "قرص ویتامین C 500mg برای تقویت سیستم ایمنی، ۳۰ عددی، تولید ابیان دارو ایران.",
+    "image_url": "https://darukade.com/abian-vitamin-c.jpg"
+  },
+  {
+    "name": "مولتی ویتامین حکیم",
+    "category": "ویتامین ها",
+    "price": 80000,
+    "description": "کپسول مولتی ویتامین روزانه با مواد معدنی، ۶۰ عددی، برند حکیم.",
+    "image_url": "https://mosbatesabz.com/hakim-multivitamin.jpg"
+  },
+  {
+    "name": "ویتامین D داروپخش",
+    "category": "ویتامین ها",
+    "price": 40000,
+    "description": "قرص ویتامین D3 1000IU برای سلامت استخوان، ۵۰ عددی، تولید داروپخش.",
+    "image_url": "https://darookhaneonline.com/darupakhsh-vitamin-d.jpg"
+  },
+  {
+    "name": "ویتامین E ابیان دارو",
+    "category": "ویتامین ها",
+    "price": 60000,
+    "description": "کپسول ویتامین E 400IU آنتی‌اکسیدان، برای پوست و مو، ۳۰ عددی.",
+    "image_url": "https://darukade.com/abian-vitamin-e.jpg"
+  },
+  {
+    "name": "ویتامین B کمپلکس حکیم",
+    "category": "ویتامین ها",
+    "price": 70000,
+    "description": "قرص ویتامین B کمپلکس برای انرژی و اعصاب، ۱۰۰ عددی، برند حکیم.",
+    "image_url": "https://mosbatesabz.com/hakim-b-complex.jpg"
+  },
+  {
+    "name": "ویتامین A داروپخش",
+    "category": "ویتامین ها",
+    "price": 45000,
+    "description": "کپسول ویتامین A برای بینایی و پوست، ۵۰ عددی، تولید داروپخش.",
+    "image_url": "https://darookhaneonline.com/darupakhsh-vitamin-a.jpg"
+  },
+  {
+    "name": "ویتامین K ابیان دارو",
+    "category": "ویتامین ها",
+    "price": 55000,
+    "description": "قرص ویتامین K برای انعقاد خون و استخوان، ۳۰ عددی.",
+    "image_url": "https://darukade.com/abian-vitamin-k.jpg"
+  },
+  {
+    "name": "بیوتین حکیم",
+    "category": "ویتامین ها",
+    "price": 65000,
+    "description": "قرص بیوتین ۵۰۰۰mcg برای مو و ناخن، ۶۰ عددی، برند حکیم.",
+    "image_url": "https://mosbatesabz.com/hakim-biotin.jpg"
+  },
+  {
+    "name": "فولیک اسید داروپخش",
+    "category": "ویتامین ها",
+    "price": 30000,
+    "description": "قرص فولیک اسید ۱mg برای زنان باردار، ۱۰۰ عددی، تولید داروپخش.",
+    "image_url": "https://darookhaneonline.com/darupakhsh-folic-acid.jpg"
+  },
+  {
+    "name": "ویتامین B12 ابیان دارو",
+    "category": "ویتامین ها",
+    "price": 50000,
+    "description": "قرص ویتامین B12 برای کم‌خونی و انرژی، ۳۰ عددی.",
+    "image_url": "https://darukade.com/abian-b12.jpg"
+  },
+  {
+    "name": "ویتامین C جویدنی حکیم",
+    "category": "ویتامین ها",
+    "price": 60000,
+    "description": "قرص جویدنی ویتامین C 250mg برای کودکان، ۶۰ عددی، برند حکیم.",
+    "image_url": "https://mosbatesabz.com/hakim-chewable-c.jpg"
+  },
+  {
+    "name": "ویتامین D3 داروپخش",
+    "category": "ویتامین ها",
+    "price": 45000,
+    "description": "قطره ویتامین D3 برای نوزادان، ۳۰ml، تولید داروپخش.",
+    "image_url": "https://darookhaneonline.com/darupakhsh-d3-drop.jpg"
+  },
+  {
+    "name": "مولتی ویتامین بانوان ابیان دارو",
+    "category": "ویتامین ها",
+    "price": 90000,
+    "description": "کپسول مولتی ویتامین ویژه بانوان با آهن، ۶۰ عددی.",
+    "image_url": "https://darukade.com/abian-women-multivitamin.jpg"
+  },
+  {
+    "name": "ویتامین B6 حکیم",
+    "category": "ویتامین ها",
+    "price": 40000,
+    "description": "قرص ویتامین B6 برای کاهش تهوع بارداری، ۵۰ عددی، برند حکیم.",
+    "image_url": "https://mosbatesabz.com/hakim-b6.jpg"
+  },
+  {
+    "name": "ویتامین E طبیعی داروپخش",
+    "category": "ویتامین ها",
+    "price": 70000,
+    "description": "کپسول ویتامین E طبیعی از منابع گیاهی، ۳۰ عددی.",
+    "image_url": "https://darookhaneonline.com/darupakhsh-natural-e.jpg"
+  },
+  {
+    "name": "ویتامین C + زینک ابیان دارو",
+    "category": "ویتامین ها",
+    "price": 75000,
+    "description": "قرص ویتامین C با زینک برای ایمنی، ۳۰ عددی.",
+    "image_url": "https://darukade.com/abian-c-zinc.jpg"
+  },
+  {
+    "name": "مولتی ویتامین آقایان حکیم",
+    "category": "ویتامین ها",
+    "price": 85000,
+    "description": "کپسول مولتی ویتامین ویژه آقایان با زینک، ۶۰ عددی، برند حکیم.",
+    "image_url": "https://mosbatesabz.com/hakim-men-multivitamin.jpg"
+  },
+  {
+    "name": "ویتامین D + کلسیم داروپخش",
+    "category": "ویتامین ها",
+    "price": 60000,
+    "description": "قرص ویتامین D با کلسیم برای استخوان، ۵۰ عددی.",
+    "image_url": "https://darookhaneonline.com/darupakhsh-d-calcium.jpg"
+  },
+  {
+    "name": "بیوتین + زینک ابیان دارو",
+    "category": "ویتامین ها",
+    "price": 70000,
+    "description": "قرص بیوتین با زینک برای مو و پوست، ۶۰ عددی.",
+    "image_url": "https://darukade.com/abian-biotin-zinc.jpg"
+  },
+  {
+    "name": "ویتامین B1 حکیم",
+    "category": "ویتامین ها",
+    "price": 35000,
+    "description": "قرص ویتامین B1 برای انرژی و اعصاب، ۱۰۰ عددی، برند حکیم.",
+    "image_url": "https://mosbatesabz.com/hakim-b1.jpg"
+  },
+  {
+    "name": "ویتامین K2 داروپخش",
+    "category": "ویتامین ها",
+    "price": 65000,
+    "description": "کپسول ویتامین K2 برای سلامت قلب و استخوان، ۳۰ عددی.",
+    "image_url": "https://darookhaneonline.com/darupakhsh-k2.jpg"
+  },
+  {
+    "name": "فولیک اسید + آهن ابیان دارو",
+    "category": "ویتامین ها",
+    "price": 50000,
+    "description": "قرص فولیک اسید با آهن برای کم‌خونی، ۶۰ عددی.",
+    "image_url": "https://darukade.com/abian-folic-iron.jpg"
+  },
+  {
+    "name": "ویتامین B کمپلکس + C حکیم",
+    "category": "ویتامین ها",
+    "price": 80000,
+    "description": "قرص ترکیبی B کمپلکس با ویتامین C، ۵۰ عددی، برند حکیم.",
+    "image_url": "https://mosbatesabz.com/hakim-b-c.jpg"
+  },
+  {
+    "name": "ویتامین A + E داروپخش",
+    "category": "ویتامین ها",
+    "price": 55000,
+    "description": "کپسول ویتامین A و E برای پوست، ۳۰ عددی.",
+    "image_url": "https://darookhaneonline.com/darupakhsh-a-e.jpg"
+  },
+  {
+    "name": "مولتی ویتامین کودکان ابیان دارو",
+    "category": "ویتامین ها",
+    "price": 70000,
+    "description": "شربت مولتی ویتامین برای کودکان، ۱۵۰ml، تولید ابیان دارو.",
+    "image_url": "https://darukade.com/abian-kids-multivitamin.jpg"
+  },
+  {
+    "name": "پروتئین وی ابیان دارو",
+    "category": "مکمل های ورزشی",
+    "price": 450000,
+    "description": "پودر پروتئین وی برای عضله‌سازی، طعم شکلات، ۹۰۰g، تولید ابیان دارو.",
+    "image_url": "https://darukade.com/abian-whey-protein.jpg"
+  },
+  {
+    "name": "کراتین حکیم",
+    "category": "مکمل های ورزشی",
+    "price": 200000,
+    "description": "پودر کراتین مونوهیدرات برای افزایش قدرت، ۳۰۰g، برند حکیم.",
+    "image_url": "https://mosbatesabz.com/hakim-creatine.jpg"
+  },
+  {
+    "name": "BCAA داروپخش",
+    "category": "مکمل های ورزشی",
+    "price": 250000,
+    "description": "کپسول BCAA برای ریکاوری عضلات، ۱۲۰ عددی، تولید داروپخش.",
+    "image_url": "https://darookhaneonline.com/darupakhsh-bcaa.jpg"
+  },
+  {
+    "name": "گلوتامین ابیان دارو",
+    "category": "مکمل های ورزشی",
+    "price": 180000,
+    "description": "پودر گلوتامین برای حمایت از سیستم ایمنی، ۵۰۰g.",
+    "image_url": "https://darukade.com/abian-glutamine.jpg"
+  },
+  {
+    "name": "پری ورک اوت حکیم",
+    "category": "مکمل های ورزشی",
+    "price": 300000,
+    "description": "پودر پیش‌تمرین برای انرژی، ۳۰۰g، برند حکیم.",
+    "image_url": "https://mosbatesabz.com/hakim-pre-workout.jpg"
+  },
+  {
+    "name": "بتا آلانین داروپخش",
+    "category": "مکمل های ورزشی",
+    "price": 150000,
+    "description": "کپسول بتا آلانین برای استقامت، ۹۰ عددی.",
+    "image_url": "https://darookhaneonline.com/darupakhsh-beta-alanine.jpg"
+  },
+  {
+    "name": "پروتئین کازئین ابیان دارو",
+    "category": "مکمل های ورزشی",
+    "price": 400000,
+    "description": "پودر پروتئین کازئین برای ریکاوری شبانه، ۹۰۰g.",
+    "image_url": "https://darukade.com/abian-casein.jpg"
+  },
+  {
+    "name": "آرژنین حکیم",
+    "category": "مکمل های ورزشی",
+    "price": 220000,
+    "description": "کپسول ال-آرژنین برای پمپ عضلانی، ۶۰ عددی، برند حکیم.",
+    "image_url": "https://mosbatesabz.com/hakim-arginine.jpg"
+  },
+  {
+    "name": "سیترولین داروپخش",
+    "category": "مکمل های ورزشی",
+    "price": 190000,
+    "description": "پودر سیترولین برای افزایش نیتریک اکسید، ۲۰۰g.",
+    "image_url": "https://darookhaneonline.com/darupakhsh-citrulline.jpg"
+  },
+  {
+    "name": "گینر ابیان دارو",
+    "category": "مکمل های ورزشی",
+    "price": 500000,
+    "description": "پودر گینر برای افزایش وزن، طعم وانیل، ۲kg.",
+    "image_url": "https://darukade.com/abian-gainer.jpg"
+  },
+  {
+    "name": "CLA حکیم",
+    "category": "مکمل های ورزشی",
+    "price": 250000,
+    "description": "کپسول CLA برای چربی‌سوزی، ۹۰ عددی، برند حکیم.",
+    "image_url": "https://mosbatesabz.com/hakim-cla.jpg"
+  },
+  {
+    "name": "ال-کارنیتین داروپخش",
+    "category": "مکمل های ورزشی",
+    "price": 180000,
+    "description": "قرص ال-کارنیتین برای متابولیسم چربی، ۶۰ عددی.",
+    "image_url": "https://darookhaneonline.com/darupakhsh-l-carnitine.jpg"
+  },
+  {
+    "name": "پروتئین گیاهی ابیان دارو",
+    "category": "مکمل های ورزشی",
+    "price": 350000,
+    "description": "پودر پروتئین گیاهی برای وگان‌ها، ۸۰۰g.",
+    "image_url": "https://darukade.com/abian-plant-protein.jpg"
+  },
+  {
+    "name": "تائورین حکیم",
+    "category": "مکمل های ورزشی",
+    "price": 160000,
+    "description": "کپسول تائورین برای تمرکز و انرژی، ۱۰۰ عددی، برند حکیم.",
+    "image_url": "https://mosbatesabz.com/hakim-taurine.jpg"
+  },
+  {
+    "name": "HMB داروپخش",
+    "category": "مکمل های ورزشی",
+    "price": 280000,
+    "description": "کپسول HMB برای جلوگیری از تخریب عضله، ۹۰ عددی.",
+    "image_url": "https://darookhaneonline.com/darupakhsh-hmb.jpg"
+  },
+  {
+    "name": "کراتین + BCAA ابیان دارو",
+    "category": "مکمل های ورزشی",
+    "price": 300000,
+    "description": "پودر ترکیبی کراتین و BCAA، ۴۰۰g.",
+    "image_url": "https://darukade.com/abian-creatine-bcaa.jpg"
+  },
+  {
+    "name": "پست ورک اوت حکیم",
+    "category": "مکمل های ورزشی",
+    "price": 320000,
+    "description": "پودر پس‌تمرین برای ریکاوری، ۵۰۰g، برند حکیم.",
+    "image_url": "https://mosbatesabz.com/hakim-post-workout.jpg"
+  },
+  {
+    "name": "زینک + منیزیم داروپخش",
+    "category": "مکمل های ورزشی",
+    "price": 150000,
+    "description": "قرص ZMA برای خواب و ریکاوری، ۶۰ عددی.",
+    "image_url": "https://darookhaneonline.com/darupakhsh-zma.jpg"
+  },
+  {
+    "name": "بتا گلوتان ابیان دارو",
+    "category": "مکمل های ورزشی",
+    "price": 200000,
+    "description": "کپسول بتا گلوتان برای ایمنی ورزشکاران، ۳۰ عددی.",
+    "image_url": "https://darukade.com/abian-beta-glucan.jpg"
+  },
+  {
+    "name": "کافئین حکیم",
+    "category": "مکمل های ورزشی",
+    "price": 120000,
+    "description": "قرص کافئین برای انرژی پیش‌تمرین، ۱۰۰ عددی، برند حکیم.",
+    "image_url": "https://mosbatesabz.com/hakim-caffeine.jpg"
+  },
+  {
+    "name": "ال-تیانین داروپخش",
+    "category": "مکمل های ورزشی",
+    "price": 180000,
+    "description": "کپسول ال-تیانین برای تمرکز، ۶۰ عددی.",
+    "image_url": "https://darookhaneonline.com/darupakhsh-l-theanine.jpg"
+  },
+  {
+    "name": "پروتئین بار ابیان دارو",
+    "category": "مکمل های ورزشی",
+    "price": 50000,
+    "description": "بار پروتئینی برای میان‌وعده، بسته ۶ عددی.",
+    "image_url": "https://darukade.com/abian-protein-bar.jpg"
+  },
+  {
+    "name": "گینر ماس حکیم",
+    "category": "مکمل های ورزشی",
+    "price": 550000,
+    "description": "پودر گینر ماس برای افزایش حجم، ۳kg، برند حکیم.",
+    "image_url": "https://mosbatesabz.com/hakim-mass-gainer.jpg"
+  },
+  {
+    "name": "ال-کارنیتین مایع داروپخش",
+    "category": "مکمل های ورزشی",
+    "price": 220000,
+    "description": "شربت ال-کارنیتین برای چربی‌سوزی، ۵۰۰ml.",
+    "image_url": "https://darookhaneonline.com/darupakhsh-liquid-carnitine.jpg"
+  },
+  {
+    "name": "BCAA + گلوتامین ابیان دارو",
+    "category": "مکمل های ورزشی",
+    "price": 280000,
+    "description": "پودر ترکیبی BCAA و گلوتامین، ۳۰۰g.",
+    "image_url": "https://darukade.com/abian-bcaa-glutamine.jpg"
+  },
+  {
+    "name": "امگا 3 ابیان دارو",
+    "category": "مکمل های غذایی",
+    "price": 120000,
+    "description": "کپسول امگا 3 برای سلامت قلب، ۶۰ عددی، تولید ابیان دارو.",
+    "image_url": "https://darukade.com/abian-omega3.jpg"
+  },
+  {
+    "name": "کلسیم + منیزیم حکیم",
+    "category": "مکمل های غذایی",
+    "price": 80000,
+    "description": "قرص کلسیم با منیزیم برای استخوان، ۱۰۰ عددی، برند حکیم.",
+    "image_url": "https://mosbatesabz.com/hakim-calcium-magnesium.jpg"
+  },
+  {
+    "name": "آهن داروپخش",
+    "category": "مکمل های غذایی",
+    "price": 50000,
+    "description": "قرص آهن برای کم‌خونی، ۵۰ عددی، تولید داروپخش.",
+    "image_url": "https://darookhaneonline.com/darupakhsh-iron.jpg"
+  },
+  {
+    "name": "پروبیوتیک ابیان دارو",
+    "category": "مکمل های غذایی",
+    "price": 150000,
+    "description": "کپسول پروبیوتیک برای گوارش، ۳۰ عددی.",
+    "image_url": "https://darukade.com/abian-probiotic.jpg"
+  },
+  {
+    "name": "کوآنزیم Q10 حکیم",
+    "category": "مکمل های غذایی",
+    "price": 200000,
+    "description": "کپسول Q10 برای انرژی و قلب، ۳۰ عددی، برند حکیم.",
+    "image_url": "https://mosbatesabz.com/hakim-q10.jpg"
+  },
+  {
+    "name": "زینک داروپخش",
+    "category": "مکمل های غذایی",
+    "price": 60000,
+    "description": "قرص زینک برای ایمنی و پوست، ۶۰ عددی.",
+    "image_url": "https://darookhaneonline.com/darupakhsh-zinc.jpg"
+  },
+  {
+    "name": "منیزیم ابیان دارو",
+    "category": "مکمل های غذایی",
+    "price": 70000,
+    "description": "قرص منیزیم برای آرامش عضلات، ۱۰۰ عددی.",
+    "image_url": "https://darukade.com/abian-magnesium.jpg"
+  },
+  {
+    "name": "کلاژن حکیم",
+    "category": "مکمل های غذایی",
+    "price": 250000,
+    "description": "پودر کلاژن برای پوست و مفاصل، ۳۰۰g، برند حکیم.",
+    "image_url": "https://mosbatesabz.com/hakim-collagen.jpg"
+  },
+  {
+    "name": "فیبر داروپخش",
+    "category": "مکمل های غذایی",
+    "price": 90000,
+    "description": "پودر فیبر برای گوارش، ۲۰۰g، تولید داروپخش.",
+    "image_url": "https://darookhaneonline.com/darupakhsh-fiber.jpg"
+  },
+  {
+    "name": "امگا 3 + 6 ابیان دارو",
+    "category": "مکمل های غذایی",
+    "price": 140000,
+    "description": "کپسول امگا 3 و 6 برای تعادل چربی‌ها، ۶۰ عددی.",
+    "image_url": "https://darukade.com/abian-omega36.jpg"
+  },
+  {
+    "name": "رویال ژلی حکیم",
+    "category": "مکمل های غذایی",
+    "price": 180000,
+    "description": "کپسول رویال ژلی برای انرژی، ۳۰ عددی، برند حکیم.",
+    "image_url": "https://mosbatesabz.com/hakim-royal-jelly.jpg"
+  },
+  {
+    "name": "جینسینگ داروپخش",
+    "category": "مکمل های غذایی",
+    "price": 110000,
+    "description": "قرص جینسینگ برای活力، ۵۰ عددی.",
+    "image_url": "https://darookhaneonline.com/darupakhsh-ginseng.jpg"
+  },
+  {
+    "name": "ال-لیزین ابیان دارو",
+    "category": "مکمل های غذایی",
+    "price": 100000,
+    "description": "کپسول ال-لیزین برای ایمنی، ۶۰ عددی.",
+    "image_url": "https://darukade.com/abian-lysine.jpg"
+  },
+  {
+    "name": "کروم حکیم",
+    "category": "مکمل های غذایی",
+    "price": 80000,
+    "description": "قرص کروم برای کنترل قند خون، ۱۰۰ عددی، برند حکیم.",
+    "image_url": "https://mosbatesabz.com/hakim-chromium.jpg"
+  },
+  {
+    "name": "سلنیوم داروپخش",
+    "category": "مکمل های غذایی",
+    "price": 70000,
+    "description": "قرص سلنیوم آنتی‌اکسیدان، ۶۰ عددی.",
+    "image_url": "https://darookhaneonline.com/darupakhsh-selenium.jpg"
+  },
+  {
+    "name": "پتاسیم ابیان دارو",
+    "category": "مکمل های غذایی",
+    "price": 60000,
+    "description": "قرص پتاسیم برای تعادل الکترولیت، ۱۰۰ عددی.",
+    "image_url": "https://darukade.com/abian-potassium.jpg"
+  },
+  {
+    "name": "ملاتونین حکیم",
+    "category": "مکمل های غذایی",
+    "price": 90000,
+    "description": "قرص ملاتونین برای خواب، ۳۰ عددی، برند حکیم.",
+    "image_url": "https://mosbatesabz.com/hakim-melatonin.jpg"
+  },
+  {
+    "name": "اسید فولیک + B12 داروپخش",
+    "category": "مکمل های غذایی",
+    "price": 55000,
+    "description": "قرص ترکیبی برای کم‌خونی، ۶۰ عددی.",
+    "image_url": "https://darookhaneonline.com/darupakhsh-folic-b12.jpg"
+  },
+  {
+    "name": "کلسیم گیاهی ابیان دارو",
+    "category": "مکمل های غذایی",
+    "price": 85000,
+    "description": "قرص کلسیم از منابع گیاهی، ۵۰ عددی.",
+    "image_url": "https://darukade.com/abian-plant-calcium.jpg"
+  },
+  {
+    "name": "پروبیوتیک کودکان حکیم",
+    "category": "مکمل های غذایی",
+    "price": 120000,
+    "description": "شربت پروبیوتیک برای کودکان، ۱۵۰ml، برند حکیم.",
+    "image_url": "https://mosbatesabz.com/hakim-kids-probiotic.jpg"
+  },
+  {
+    "name": "امگا 3 کودکان داروپخش",
+    "category": "مکمل های غذایی",
+    "price": 100000,
+    "description": "قطره امگا 3 برای کودکان، ۳۰ml.",
+    "image_url": "https://darookhaneonline.com/darupakhsh-kids-omega3.jpg"
+  },
+  {
+    "name": "کوآنزیم Q10 + امگا 3 ابیان دارو",
+    "category": "مکمل های غذایی",
+    "price": 220000,
+    "description": "کپسول ترکیبی برای قلب، ۳۰ عددی.",
+    "image_url": "https://darukade.com/abian-q10-omega.jpg"
+  },
+  {
+    "name": "زینک + ویتامین C حکیم",
+    "category": "مکمل های غذایی",
+    "price": 75000,
+    "description": "قرص زینک با ویتامین C برای ایمنی، ۶۰ عددی، برند حکیم.",
+    "image_url": "https://mosbatesabz.com/hakim-zinc-c.jpg"
+  },
+  {
+    "name": "فیبر + پروبیوتیک داروپخش",
+    "category": "مکمل های غذایی",
+    "price": 130000,
+    "description": "پودر ترکیبی برای گوارش، ۲۰۰g.",
+    "image_url": "https://darookhaneonline.com/darupakhsh-fiber-probiotic.jpg"
+  },
+  {
+    "name": "کلاژن + ویتامین C ابیان دارو",
+    "category": "مکمل های غذایی",
+    "price": 280000,
+    "description": "پودر کلاژن با ویتامین C برای پوست، ۳۰۰g.",
+    "image_url": "https://darukade.com/abian-collagen-c.jpg"
+  }
+]

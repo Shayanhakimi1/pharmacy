@@ -1,0 +1,189 @@
+/* Custom Swiper Styles for CategoryIcons - Enhanced for Infinite Loop */
+.category-swiper {
+  padding: 0 20px;
+  overflow: hidden;
+  width: 100%;
+  max-width: 100%;
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+  position: relative;
+}
+
+/* Mobile optimizations */
+@media (max-width: 768px) {
+  .category-swiper {
+    padding: 0 12px;
+    margin: 0 -12px;
+  }
+}
+
+/* Desktop optimizations */
+@media (min-width: 768px) {
+  .category-swiper {
+    padding: 0 20px;
+    margin: 0 -10px;
+  }
+}
+
+/* Ensure slides are properly spaced and centered */
+.category-swiper .swiper-slide {
+  height: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: auto !important;
+  flex-shrink: 0;
+  text-align: center;
+}
+
+/* Prevent horizontal overflow and center wrapper */
+.category-swiper .swiper-wrapper {
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  display: flex;
+}
+
+/* Container overflow control */
+.category-swiper-container {
+  overflow: hidden;
+  width: 100%;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Disable all Swiper navigation */
+.category-swiper .swiper-button-next,
+.category-swiper .swiper-button-prev,
+.swiper-button-next,
+.swiper-button-prev {
+  display: none !important;
+}
+
+/* Enhanced smooth transitions and infinite loop */
+.category-swiper .swiper-wrapper {
+  transition-timing-function: cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  will-change: transform;
+  transform-style: preserve-3d;
+  display: flex;
+  align-items: center;
+  box-sizing: border-box;
+}
+
+/* Ensure smooth infinite loop with hardware acceleration */
+.category-swiper .swiper-slide {
+  flex-shrink: 0;
+  width: auto !important;
+  opacity: 1;
+  transform: translateZ(0);
+  backface-visibility: hidden;
+  will-change: transform;
+  position: relative;
+}
+
+/* Optimize for smooth scrolling with GPU acceleration */
+.category-swiper {
+  transform: translateZ(0);
+  backface-visibility: hidden;
+  perspective: 1000px;
+  contain: layout style paint;
+  will-change: transform;
+}
+
+/* Remove any stuttering and ensure smooth transitions */
+.category-swiper .swiper-slide-active,
+.category-swiper .swiper-slide-next,
+.category-swiper .swiper-slide-prev,
+.category-swiper .swiper-slide-duplicate {
+  transform: translateZ(0);
+  will-change: transform;
+}
+
+/* Ensure duplicate slides are properly handled */
+.category-swiper .swiper-slide-duplicate {
+  opacity: 1 !important;
+  visibility: visible !important;
+  pointer-events: auto !important;
+}
+
+/* Prevent any layout shifts during infinite loop */
+.category-swiper .swiper-wrapper {
+  transform-style: preserve-3d;
+  backface-visibility: hidden;
+}
+
+/* Mobile touch improvements */
+@media (max-width: 768px) {
+  .category-swiper {
+    touch-action: pan-x;
+    padding: 0 8px;
+    margin: 0 -8px;
+  }
+
+  .category-swiper .swiper-slide {
+    user-select: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .category-swiper-container {
+    overflow: hidden;
+    width: 100vw;
+    margin-left: calc(-50vw + 50%);
+    margin-right: calc(-50vw + 50%);
+  }
+}
+
+/* Prevent body scroll when swiping */
+.category-swiper .swiper-wrapper {
+  will-change: transform;
+}
+
+/* Fix for very small screens */
+@media (max-width: 480px) {
+  .category-swiper {
+    padding: 0 4px;
+    margin: 0 -4px;
+  }
+}
+
+/* Additional optimizations for infinite loop */
+.category-swiper .swiper-container {
+  overflow: hidden;
+  position: relative;
+}
+
+/* Ensure smooth performance on all devices */
+.category-swiper * {
+  box-sizing: border-box;
+}
+
+/* Prevent any visual glitches during loop transitions */
+.category-swiper .swiper-slide {
+  transform: translate3d(0, 0, 0);
+  -webkit-transform: translate3d(0, 0, 0);
+}
+
+/* Force hardware acceleration for better performance */
+.category-swiper,
+.category-swiper .swiper-wrapper,
+.category-swiper .swiper-slide {
+  -webkit-transform: translateZ(0);
+  -moz-transform: translateZ(0);
+  -ms-transform: translateZ(0);
+  -o-transform: translateZ(0);
+  transform: translateZ(0);
+}
+
+/* Ensure consistent slide sizing */
+.category-swiper .swiper-slide > div {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

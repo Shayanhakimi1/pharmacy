@@ -1,0 +1,21 @@
+{
+  "enabled": true,
+  "name": "Update Documentation on Code Changes",
+  "description": "Monitors changes to source files and prompts to update relevant documentation in README.md or docs folder",
+  "version": "1",
+  "when": {
+    "type": "fileEdited",
+    "patterns": [
+      "src/**/*.jsx",
+      "src/**/*.js",
+      "src/**/*.css",
+      "src/**/*.json",
+      "*.js",
+      "*.html"
+    ]
+  },
+  "then": {
+    "type": "askAgent",
+    "prompt": "I noticed changes to source files in the project. Please review these changes and update the documentation in README.md to reflect the current state of the project. If there are specific features, APIs, or usage instructions that have changed, make sure they are accurately documented. Consider if any diagrams, examples, or explanations need to be added or modified to keep the documentation comprehensive and up-to-date."
+  }
+}

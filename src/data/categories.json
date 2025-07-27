@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "name": "آرایشی بهداشتی",
+    "slug": "cosmetics",
+    "icon": "fa-palette",
+    "color": "#E91E63",
+    "image": "https://images.unsplash.com/photo-1556228578-8c89e6adf883?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80"
+  },
+  {
+    "id": 2,
+    "name": "مکمل غذایی",
+    "slug": "supplements",
+    "icon": "fa-pills",
+    "color": "#4CAF50",
+    "image": "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80"
+  },
+  {
+    "id": 3,
+    "name": "مکمل ورزشی",
+    "slug": "sports-supplements",
+    "icon": "fa-dumbbell",
+    "color": "#FF9800",
+    "image": "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80"
+  },
+  {
+    "id": 4,
+    "name": "مادر و کودک",
+    "slug": "mother-child",
+    "icon": "fa-baby",
+    "color": "#2196F3",
+    "image": "https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80"
+  },
+  {
+    "id": 5,
+    "name": "داروهای گیاهی",
+    "slug": "herbal-medicines",
+    "icon": "fa-leaf",
+    "color": "#8BC34A",
+    "image": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80"
+  },
+  {
+    "id": 6,
+    "name": "مراقبت دندان",
+    "slug": "dental-care",
+    "icon": "fa-tooth",
+    "color": "#00BCD4",
+    "image": "https://images.unsplash.com/photo-1607619056574-7b8d3ee536b2?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80"
+  },
+  {
+    "id": 7,
+    "name": "مکمل کودکان",
+    "slug": "kids-supplements",
+    "icon": "fa-child",
+    "color": "#9C27B0",
+    "image": "https://images.unsplash.com/photo-1550572017-edd951aa8f72?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80"
+  },
+  {
+    "id": 8,
+    "name": "تجهیزات پزشکی",
+    "slug": "medical-equipment",
+    "icon": "fa-stethoscope",
+    "color": "#607D8B",
+    "image": "https://images.unsplash.com/photo-1576671081837-49000212a370?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80"
+  }
+]
