@@ -1,17 +1,17 @@
 import React from "react";
 import { Link } from "react-router-dom";
 import productsService from "../services/ProductsService";
+import productsData from "../data/products.json";
 
 const ProductShowcase = () => {
-  // Get the specific products by their IDs
+  // Get the specific products by their IDs directly from JSON
   const showcaseProductIds = [41, 42, 43, 44]; // IDs for the 4 specific products
-  const allProducts = productsService.getAllProducts();
   const showcaseProducts = showcaseProductIds
-    .map((id) => allProducts.find((product) => product.id === id))
+    .map((id) => productsData.find((product) => product.id === id))
     .filter((product) => product); // Filter out any undefined products
 
   // Debug: Log to see what we're getting
-  console.log("All products count:", allProducts.length);
+  console.log("Products from JSON:", productsData.length);
   console.log("Showcase products found:", showcaseProducts.length);
   console.log("Showcase products:", showcaseProducts);
 
