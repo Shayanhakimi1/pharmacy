@@ -2,10 +2,10 @@ import React from "react";
 
 import MainSlider from "../components/MainSlider";
 import CategoryIcons from "../components/CategoryIcons";
-import ProductSlider from "../components/ProductSlider";
+import DiscountSection from "../components/DiscountSection";
+import PopularBrands from "../components/PopularBrands";
 import PromotionalBanners from "../components/PromotionalBanners";
 import ProductShowcase from "../components/ProductShowcase";
-import DiscountSection from "../components/DiscountSection";
 
 const Homepage = () => {
   return (
@@ -16,17 +16,17 @@ const Homepage = () => {
       {/* Category Icons */}
       <CategoryIcons />
 
-      {/* Product Slider */}
-      <ProductSlider />
+      {/* Discount Products Section */}
+      <DiscountSection />
+
+      {/* Popular Brands Section */}
+      <PopularBrands />
 
       {/* Promotional Banners */}
       <PromotionalBanners />
 
       {/* Product Showcase Section */}
       <ProductShowcase />
-
-      {/* Discount Products Section */}
-      <DiscountSection />
     </div>
   );
 };
