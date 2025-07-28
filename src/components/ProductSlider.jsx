@@ -110,11 +110,11 @@ const ProductSlider = () => {
 
           {/* Product Slider */}
           <div className="relative">
-            {/* Navigation Buttons - Fixed for RTL */}
-            <button className="product-slider-prev absolute right-0 top-1/2 -translate-y-1/2 z-10 w-10 h-10 bg-white rounded-full shadow-lg flex items-center justify-center hover:bg-gray-50 transition-colors duration-300 -mr-5">
+            {/* Navigation Buttons - Fixed for RTL and horizontal scroll */}
+            <button className="product-slider-prev absolute right-2 top-1/2 -translate-y-1/2 z-10 w-10 h-10 bg-white rounded-full shadow-lg flex items-center justify-center hover:bg-gray-50 transition-colors duration-300">
               <FiChevronLeft className="w-5 h-5 text-gray-600" />
             </button>
-            <button className="product-slider-next absolute left-0 top-1/2 -translate-y-1/2 z-10 w-10 h-10 bg-white rounded-full shadow-lg flex items-center justify-center hover:bg-gray-50 transition-colors duration-300 -ml-5">
+            <button className="product-slider-next absolute left-2 top-1/2 -translate-y-1/2 z-10 w-10 h-10 bg-white rounded-full shadow-lg flex items-center justify-center hover:bg-gray-50 transition-colors duration-300">
               <FiChevronRight className="w-5 h-5 text-gray-600" />
             </button>
 

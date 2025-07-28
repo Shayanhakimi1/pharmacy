@@ -155,11 +155,11 @@ const DiscountSection = () => {
                 })}
               </Swiper>
 
-              {/* Navigation Arrows */}
-              <div className="discount-swiper-button-prev absolute top-1/2 -translate-y-1/2 -left-4 z-10 w-10 h-10 bg-white rounded-full shadow-lg flex items-center justify-center cursor-pointer hover:bg-gray-50 transition-colors">
+              {/* Navigation Arrows - Fixed for horizontal scroll */}
+              <div className="discount-swiper-button-prev absolute top-1/2 -translate-y-1/2 left-2 z-10 w-10 h-10 bg-white rounded-full shadow-lg flex items-center justify-center cursor-pointer hover:bg-gray-50 transition-colors">
                 <FiArrowRight className="w-5 h-5 text-gray-600" />
               </div>
-              <div className="discount-swiper-button-next absolute top-1/2 -translate-y-1/2 -right-4 z-10 w-10 h-10 bg-white rounded-full shadow-lg flex items-center justify-center cursor-pointer hover:bg-gray-50 transition-colors">
+              <div className="discount-swiper-button-next absolute top-1/2 -translate-y-1/2 right-2 z-10 w-10 h-10 bg-white rounded-full shadow-lg flex items-center justify-center cursor-pointer hover:bg-gray-50 transition-colors">
                 <FiArrowLeft className="w-5 h-5 text-gray-600" />
               </div>
             </div>

@@ -6,6 +6,7 @@ import DiscountSection from "../components/DiscountSection";
 import PopularBrands from "../components/PopularBrands";
 import PromotionalBanners from "../components/PromotionalBanners";
 import ProductShowcase from "../components/ProductShowcase";
+import ProductSlider from "../components/ProductSlider";
 
 const Homepage = () => {
   return (
@@ -27,6 +28,9 @@ const Homepage = () => {
 
       {/* Product Showcase Section */}
       <ProductShowcase />
+
+      {/* All Products Section */}
+      <ProductSlider />
     </div>
   );
 };

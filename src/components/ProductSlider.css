@@ -185,29 +185,23 @@
 /* RTL support - Navigation arrows positioned correctly for Persian layout */
 .product-slider-prev {
   /* Previous button on the right side for RTL */
-  right: 0;
-  margin-right: -20px;
+  right: 8px;
 }
 
 .product-slider-next {
   /* Next button on the left side for RTL */
-  left: 0;
-  margin-left: -20px;
+  left: 8px;
 }
 
 /* Ensure proper RTL behavior */
 [dir="rtl"] .product-slider-prev,
 .product-slider-prev {
-  right: 0;
+  right: 8px;
   left: auto;
-  margin-right: -20px;
-  margin-left: 0;
 }
 
 [dir="rtl"] .product-slider-next,
 .product-slider-next {
-  left: 0;
+  left: 8px;
   right: auto;
-  margin-left: -20px;
-  margin-right: 0;
 }
