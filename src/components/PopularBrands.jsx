@@ -7,38 +7,38 @@ const PopularBrands = () => {
       id: 1,
       name: "Eurho Vital",
       image: "/images/Eurho-Vital-1.png",
-      alt: "برند یورو ویتال"
+      alt: "برند یورو ویتال",
     },
     {
       id: 2,
       name: "Health Aid",
       image: "/images/Health-aid-brand-1.png",
-      alt: "برند هلث اید"
+      alt: "برند هلث اید",
     },
     {
       id: 3,
       name: "Karen",
       image: "/images/Karen.png",
-      alt: "برند کارن"
+      alt: "برند کارن",
     },
     {
       id: 4,
       name: "Kodex",
       image: "/images/Kodex-1.png",
-      alt: "برند کودکس"
+      alt: "برند کودکس",
     },
     {
       id: 5,
       name: "Moltobella",
       image: "/images/Moltobella.png",
-      alt: "برند مولتوبلا"
+      alt: "برند مولتوبلا",
     },
     {
       id: 6,
       name: "Natures Plenty",
       image: "/images/Natures-Plenty-1.png",
-      alt: "برند نیچرز پلنتی"
-    }
+      alt: "برند نیچرز پلنتی",
+    },
   ];
 
   return (
@@ -49,9 +49,7 @@ const PopularBrands = () => {
           <h2 className="text-2xl md:text-3xl font-bold text-gray-800 mb-2">
             برندهای محبوب داروخانه
           </h2>
-          <p className="text-gray-600">
-            معتبرترین برندهای دارویی و بهداشتی
-          </p>
+          <p className="text-gray-600">معتبرترین برندهای دارویی و بهداشتی</p>
         </div>
 
         {/* Brands Grid */}
@@ -65,7 +63,7 @@ const PopularBrands = () => {
                 <img
                   src={brand.image}
                   alt={brand.alt}
-                  className="max-w-full max-h-full object-contain group-hover:scale-105 transition-transform duration-300 filter grayscale group-hover:grayscale-0"
+                  className="max-w-full max-h-full object-contain group-hover:scale-105 transition-transform duration-300"
                   onError={(e) => {
                     // Fallback to a placeholder if brand image fails to load
                     e.target.src = "/images/p8.jpg";
