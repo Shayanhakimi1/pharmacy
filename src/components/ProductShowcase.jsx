@@ -26,7 +26,7 @@ const ProductShowcase = () => {
                 alt={product.name}
                 className="w-full h-auto object-contain"
                 onError={(e) => {
-                  e.target.src = "/src/assets/p8.jpg";
+                  e.target.src = "/images/p8.jpg";
                 }}
               />
             </Link>

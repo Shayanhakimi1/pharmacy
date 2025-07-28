@@ -12,7 +12,7 @@ import { useCart } from "../context/CartContext";
 import productsService from "../services/ProductsService";
 import ProductCard from "../components/ProductCard";
 import toast from "react-hot-toast";
-import p8Image from "../assets/p8.jpg";
+// Removed p8Image import - using dynamic image paths
 
 const ProductDetailPage = () => {
   const { id } = useParams();
@@ -84,8 +84,8 @@ const ProductDetailPage = () => {
   const cartItem = getCartItem(product.id);
   const inCart = isInCart(product.id);
 
-  // Mock images array (using same image for gallery)
-  const productImages = [p8Image, p8Image, p8Image];
+  // Mock images array (using product image for gallery)
+  const productImages = [product.image, product.image, product.image];
 
   return (
     <div className="min-h-screen bg-gray-50">
@@ -116,8 +116,7 @@ const ProductDetailPage = () => {
                 alt={product.name}
                 className="w-full h-96 object-cover"
                 onError={(e) => {
-                  e.target.src =
-                    "https://via.placeholder.com/400x400/e5e7eb/6b7280?text=عکس+محصول";
+                  e.target.src = "/images/p8.jpg";
                 }}
               />
 

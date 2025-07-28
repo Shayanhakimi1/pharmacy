@@ -1,5 +1,11 @@
 import React, { useState, useMemo } from "react";
-import { FiSearch, FiFilter, FiGrid, FiList, FiShoppingCart } from "react-icons/fi";
+import {
+  FiSearch,
+  FiFilter,
+  FiGrid,
+  FiList,
+  FiShoppingCart,
+} from "react-icons/fi";
 import { useCart } from "../context/CartContext";
 import { useNavigate } from "react-router-dom";
 import productsService from "../services/ProductsService";
@@ -19,7 +25,9 @@ const AllProducts = () => {
 
   // Get unique categories
   const categories = useMemo(() => {
-    const uniqueCategories = [...new Set(allProducts.map(product => product.category))];
+    const uniqueCategories = [
+      ...new Set(allProducts.map((product) => product.category)),
+    ];
     return uniqueCategories.sort();
   }, [allProducts]);
 
@@ -29,16 +37,19 @@ const AllProducts = () => {
 
     // Filter by search term
     if (searchTerm) {
-      filtered = filtered.filter(product =>
-        product.name.toLowerCase().includes(searchTerm.toLowerCase()) ||
-        product.brand.toLowerCase().includes(searchTerm.toLowerCase()) ||
-        product.category.toLowerCase().includes(searchTerm.toLowerCase())
+      filtered = filtered.filter(
+        (product) =>
+          product.name.toLowerCase().includes(searchTerm.toLowerCase()) ||
+          product.brand.toLowerCase().includes(searchTerm.toLowerCase()) ||
+          product.category.toLowerCase().includes(searchTerm.toLowerCase())
       );
     }
 
     // Filter by category
     if (selectedCategory !== "all") {
-      filtered = filtered.filter(product => product.category === selectedCategory);
+      filtered = filtered.filter(
+        (product) => product.category === selectedCategory
+      );
     }
 
     // Sort products
@@ -63,7 +74,10 @@ const AllProducts = () => {
   // Pagination
   const totalPages = Math.ceil(filteredProducts.length / productsPerPage);
   const startIndex = (currentPage - 1) * productsPerPage;
-  const paginatedProducts = filteredProducts.slice(startIndex, startIndex + productsPerPage);
+  const paginatedProducts = filteredProducts.slice(
+    startIndex,
+    startIndex + productsPerPage
+  );
 
   // Format price with Persian numbers
   const formatPrice = (price) => {
@@ -89,7 +103,9 @@ const AllProducts = () => {
       {/* Header */}
       <div className="bg-white shadow-sm">
         <div className="max-w-7xl mx-auto px-4 py-6">
-          <h1 className="text-3xl font-bold text-gray-900 mb-2">تمامی محصولات</h1>
+          <h1 className="text-3xl font-bold text-gray-900 mb-2">
+            تمامی محصولات
+          </h1>
           <p className="text-gray-600">
             {filteredProducts.length} محصول از {allProducts.length} محصول
           </p>
@@ -167,20 +183,33 @@ const AllProducts = () => {
             <div className="bg-white rounded-lg shadow-sm p-4 mb-6 flex items-center justify-between">
               <div className="flex items-center gap-4">
                 <span className="text-sm text-gray-600">
-                  نمایش {startIndex + 1}-{Math.min(startIndex + productsPerPage, filteredProducts.length)} از {filteredProducts.length} محصول
+                  نمایش {startIndex + 1}-
+                  {Math.min(
+                    startIndex + productsPerPage,
+                    filteredProducts.length
+                  )}{" "}
+                  از {filteredProducts.length} محصول
                 </span>
               </div>
-              
+
               <div className="flex items-center gap-2">
                 <button
                   onClick={() => setViewMode("grid")}
-                  className={`p-2 rounded ${viewMode === "grid" ? "bg-green-100 text-green-600" : "text-gray-400 hover:text-gray-600"}`}
+                  className={`p-2 rounded ${
+                    viewMode === "grid"
+                      ? "bg-green-100 text-green-600"
+                      : "text-gray-400 hover:text-gray-600"
+                  }`}
                 >
                   <FiGrid className="w-4 h-4" />
                 </button>
                 <button
                   onClick={() => setViewMode("list")}
-                  className={`p-2 rounded ${viewMode === "list" ? "bg-green-100 text-green-600" : "text-gray-400 hover:text-gray-600"}`}
+                  className={`p-2 rounded ${
+                    viewMode === "list"
+                      ? "bg-green-100 text-green-600"
+                      : "text-gray-400 hover:text-gray-600"
+                  }`}
                 >
                   <FiList className="w-4 h-4" />
                 </button>
@@ -191,14 +220,18 @@ const AllProducts = () => {
             {paginatedProducts.length === 0 ? (
               <div className="bg-white rounded-lg shadow-sm p-12 text-center">
                 <p className="text-gray-500 text-lg">محصولی یافت نشد</p>
-                <p className="text-gray-400 mt-2">لطفاً فیلترهای خود را تغییر دهید</p>
+                <p className="text-gray-400 mt-2">
+                  لطفاً فیلترهای خود را تغییر دهید
+                </p>
               </div>
             ) : (
-              <div className={`grid gap-6 ${
-                viewMode === "grid" 
-                  ? "grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4" 
-                  : "grid-cols-1"
-              }`}>
+              <div
+                className={`grid gap-6 ${
+                  viewMode === "grid"
+                    ? "grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4"
+                    : "grid-cols-1"
+                }`}
+              >
                 {paginatedProducts.map((product) => (
                   <div
                     key={product.id}
@@ -208,24 +241,34 @@ const AllProducts = () => {
                     onClick={() => handleProductClick(product.id)}
                   >
                     {/* Product Image */}
-                    <div className={`relative overflow-hidden ${
-                      viewMode === "list" ? "w-32 h-32 flex-shrink-0" : "w-full h-48"
-                    }`}>
+                    <div
+                      className={`relative overflow-hidden ${
+                        viewMode === "list"
+                          ? "w-32 h-32 flex-shrink-0"
+                          : "w-full h-48"
+                      }`}
+                    >
                       <img
                         src={product.image}
                         alt={product.name}
                         className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
                         onError={(e) => {
-                          e.target.src = "/src/assets/p8.jpg";
+                          e.target.src = "/images/p8.jpg";
                         }}
                       />
-                      
+
                       {/* Discount Badge */}
-                      {product.originalPrice && product.originalPrice > product.price && (
-                        <div className="absolute top-2 right-2 bg-red-500 text-white px-2 py-1 rounded-full text-xs font-medium">
-                          {Math.round(((product.originalPrice - product.price) / product.originalPrice) * 100)}% تخفیف
-                        </div>
-                      )}
+                      {product.originalPrice &&
+                        product.originalPrice > product.price && (
+                          <div className="absolute top-2 right-2 bg-red-500 text-white px-2 py-1 rounded-full text-xs font-medium">
+                            {Math.round(
+                              ((product.originalPrice - product.price) /
+                                product.originalPrice) *
+                                100
+                            )}
+                            % تخفیف
+                          </div>
+                        )}
 
                       {/* Add to Cart Button */}
                       <button
@@ -237,42 +280,51 @@ const AllProducts = () => {
                     </div>
 
                     {/* Product Info */}
-                    <div className={`p-4 ${viewMode === "list" ? "flex-1" : ""}`}>
+                    <div
+                      className={`p-4 ${viewMode === "list" ? "flex-1" : ""}`}
+                    >
                       {/* Category */}
                       <span className="text-xs text-green-600 font-medium bg-green-50 px-2 py-1 rounded-full">
                         {product.category}
                       </span>
-                      
+
                       {/* Product Name */}
-                      <h3 className={`font-semibold text-gray-900 mt-2 mb-2 ${
-                        viewMode === "list" ? "text-base" : "text-sm line-clamp-2"
-                      }`}>
+                      <h3
+                        className={`font-semibold text-gray-900 mt-2 mb-2 ${
+                          viewMode === "list"
+                            ? "text-base"
+                            : "text-sm line-clamp-2"
+                        }`}
+                      >
                         {product.name}
                       </h3>
-                      
+
                       {/* Brand */}
                       {product.brand && (
-                        <p className="text-xs text-gray-500 mb-2">{product.brand}</p>
+                        <p className="text-xs text-gray-500 mb-2">
+                          {product.brand}
+                        </p>
                       )}
-                      
+
                       {/* Description (List view only) */}
                       {viewMode === "list" && (
                         <p className="text-sm text-gray-600 mb-3 line-clamp-2">
                           {product.description}
                         </p>
                       )}
-                      
+
                       {/* Price */}
                       <div className="flex items-center justify-between">
                         <div className="flex flex-col">
                           <span className="text-lg font-bold text-gray-900">
                             {formatPrice(product.price)} تومان
                           </span>
-                          {product.originalPrice && product.originalPrice > product.price && (
-                            <span className="text-sm text-gray-400 line-through">
-                              {formatPrice(product.originalPrice)} تومان
-                            </span>
-                          )}
+                          {product.originalPrice &&
+                            product.originalPrice > product.price && (
+                              <span className="text-sm text-gray-400 line-through">
+                                {formatPrice(product.originalPrice)} تومان
+                              </span>
+                            )}
                         </div>
                       </div>
                     </div>
@@ -285,19 +337,21 @@ const AllProducts = () => {
             {totalPages > 1 && (
               <div className="mt-8 flex justify-center">
                 <div className="flex items-center gap-2">
-                  {Array.from({ length: totalPages }, (_, i) => i + 1).map((page) => (
-                    <button
-                      key={page}
-                      onClick={() => handlePageChange(page)}
-                      className={`px-3 py-2 rounded ${
-                        currentPage === page
-                          ? "bg-green-600 text-white"
-                          : "bg-white text-gray-700 hover:bg-gray-50"
-                      } border border-gray-300 transition-colors duration-200`}
-                    >
-                      {page}
-                    </button>
-                  ))}
+                  {Array.from({ length: totalPages }, (_, i) => i + 1).map(
+                    (page) => (
+                      <button
+                        key={page}
+                        onClick={() => handlePageChange(page)}
+                        className={`px-3 py-2 rounded ${
+                          currentPage === page
+                            ? "bg-green-600 text-white"
+                            : "bg-white text-gray-700 hover:bg-gray-50"
+                        } border border-gray-300 transition-colors duration-200`}
+                      >
+                        {page}
+                      </button>
+                    )
+                  )}
                 </div>
               </div>
             )}

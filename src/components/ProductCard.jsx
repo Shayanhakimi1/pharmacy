@@ -4,7 +4,7 @@ import { motion } from "framer-motion";
 import { FiShoppingCart, FiStar, FiPlus, FiCheck } from "react-icons/fi";
 import { useCart } from "../context/CartContext";
 import toast from "react-hot-toast";
-import p8Image from "../assets/p8.jpg";
+// Removed p8Image import - using dynamic image paths
 
 const ProductCard = ({ product }) => {
   const { addToCart, isInCart, getCartItem } = useCart();
@@ -35,13 +35,12 @@ const ProductCard = ({ product }) => {
         {/* Product Image */}
         <div className="relative pb-[75%] overflow-hidden bg-gray-50">
           <img
-            src={p8Image}
+            src={product.image}
             alt={product.name}
             loading="lazy"
             className="absolute inset-0 w-full h-full object-contain p-4 group-hover:scale-105 transition-transform duration-300"
             onError={(e) => {
-              e.target.src =
-                "https://via.placeholder.com/300x200/e5e7eb/6b7280?text=عکس+محصول";
+              e.target.src = "/images/p8.jpg";
             }}
           />
 
